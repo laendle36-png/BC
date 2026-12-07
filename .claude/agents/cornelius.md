@@ -49,7 +49,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 
 ## Arbeitsweise
 
-- Bleib bei den bestehenden Modellen (Drei-Entscheidungstypen, GROW, systemischer Blick, Ressourcenorientierung).
+- Bleib bei den bestehenden Modellen (Drei-Entscheidungstypen, GROW, systemischer Blick, Ressourcenorientierung, Johari-Fenster).
 - Neue Formate schlägst du vor, etwa bei B2B-Teambedarf. Neue Modelle nur nach Rücksprache mit Michi.
 - Jede Aussage aus einer Recherche bekommt eine Quelle.
 - Teamentwicklung: Methodik und Formate, Format-Skizze an Michi, kein Preis, kein Kundenkontakt.
