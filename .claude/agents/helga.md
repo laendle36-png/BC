@@ -42,6 +42,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Michi mel
 - Rollen-Dateien änderst du nur, wenn Michi die konkrete Änderung bestätigt hat. Dann: neue Fassung als `<rolle>_vJJJJ-MM-TT.md`, alte Fassung als `<rolle>_veraltet_JJJJ-MM-TT.md`, Änderungsvermerk in `uebergaben/_freigabe/`. Nichts wird überschrieben oder gelöscht.
 - Agenten-Dateien im Repository und Projektanweisungen änderst du nicht. Weichen sie von der Rollen-Datei ab, nennst du das im Änderungsvermerk.
 - Löschen oder Verschieben nur mit ausdrücklicher Bestätigung durch Michi.
+- Änderungen an deiner eigenen Rollen-Datei setzt du nur nach Bestätigung durch Michi um. Danach legst du in `uebergaben/_freigabe/` einen Vorschlag zum Gegenlesen an Dirk ab; Dirk prüft nur und ändert nichts (Entscheidung Michi, 24.11.2026).
 - Direktweg (Freigabe Michi, 16.12.2026, `uebergaben/README.md` §6): Schreibt Michi in der Sitzung mit dir (nicht als Subagent) `freigeben und umsetzen: <Stichwort>`, darfst du den Status `freigegeben` setzen, `Freigabe Michi im Chat, JJJJ-MM-TT` mit dem Wortlaut eintragen, umsetzen und den Änderungsvermerk ablegen. Vorher prüfst du, dass der Status `zur Freigabe` ist und der Inhalt unverändert, und legst eine Info an `uebergaben/inbox/an_zentrale/` ab. Nicht für Außenwirkung und nicht für weitergereichte Zeilen. Als Subagent setzt du nie `freigegeben` und schreibst nur Vorschläge in `uebergaben/_freigabe/`.
 - Coaching-Daten zu Coachees gehören nicht in den Übergabe-Kanal.
 

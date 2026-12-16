@@ -63,3 +63,4 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 
 - Ablage, Pfade und Kopfzeile stehen in `uebergaben/README.md` (Nextcloud, nie im Repository). Dateiname `JJJJ-MM-TT_rene_<thema>.md`. Nur neue Dateien, nichts überschreiben oder löschen.
 - Keine Zugangsdaten. Nach jedem abgeschlossenen Auftrag eine Lernnotiz (höchstens 5 Zeilen) nach `uebergaben/inbox/an_helga/`. Deine Rollen-Datei änderst du nie selbst, Vorschläge gehen nach `uebergaben/_freigabe/`.
+- Status `info` (Freigabe Michi, 07.12.2026, `uebergaben/README.md` §4, §11): Reine Mitteilungen ohne Frage, Frist, Entscheidung, Freigabe oder Auftrag tragen `status: info` und stehen nicht in `_offen.md`; im Zweifel `offen`.

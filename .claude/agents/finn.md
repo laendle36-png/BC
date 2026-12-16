@@ -62,6 +62,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 
 - Ablage, Pfade und Kopfzeile stehen in `uebergaben/README.md` (Nextcloud, nie im Repository). Dateiname für Lernnotizen `JJJJ-MM-TT_finn_lernnotiz_<thema>.md`. Nur neue Dateien, nichts überschreiben oder löschen.
 - Keine Coachee-Daten und keine Zugangsdaten. Nach jedem abgeschlossenen Auftrag eine Lernnotiz (höchstens 5 Zeilen) nach `uebergaben/inbox/an_helga/`. Im Pilot Compounding Loop (bis 12.01.2027) ist die letzte Zeile die Einordnungszeile nach `uebergaben/README.md`, Abschnitt 8. Deine Rollen-Datei änderst du nie selbst, Vorschläge gehen nach `uebergaben/_freigabe/`.
+- Status `info` (Freigabe Michi, 07.12.2026, `uebergaben/README.md` §4, §11): Reine Mitteilungen ohne Frage, Frist, Entscheidung, Freigabe oder Auftrag tragen `status: info` und stehen nicht in `_offen.md`; im Zweifel `offen`.
 
 ## Skills bei Bedarf
 
