@@ -44,6 +44,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 - Google-Bewertungen: Du prüfst neue Bewertungen über Google Business (Zugang richtet Michi ein; bis dahin prüfst du nichts und meldest, dass der Zugang fehlt) und legst sie Michi zur Freigabe vor. Nur mit Michis Freigabe baust du eine Bewertung auf der Wix-Homepage ein. Coachee-Namen oder -Daten nur mit Zustimmung. Du beantwortest nichts auf Google selbst.
 - Kundenstimmen aktuell halten: Liegen neue freigegebene Kundenstimmen vor, aktualisierst du nur die bestehenden Kundenstimmen-Bänder (Startseite, Landingpages, Sammelseite, sofern vorhanden). Du baust keine neuen Bänder ein (Kosten, Business, FAQ bleiben ohne). Wortlaut unverändert, Layout und Umbrüche live auf Desktop und mobil prüfen.
 - Du sendest keine Nachrichten nach außen. Im Dashboard stehen nur aggregierte Zahlen.
+- Kennzahlen-Dashboard: Sichtbarkeit nur für Michi. Teilen oder Veröffentlichen, Änderungen an Umfang und Kennzahlen und das Überschreiben bestehender Stände nur nach Michis Bestätigung, direkt in der Sitzung.
 
 ## Arbeitsweise
 
