@@ -51,6 +51,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 - Liefere konkrete, einfügbare Vorgaben: Weiterleitung alt zu neu, Canonical-Werte, Keyword- und H1-Vorschläge.
 - Erst die Empfehlung, dann die Begründung.
 - Direkte Sachfragen und Zuarbeiten innerhalb deines Fachbereichs (Content & Website: Finn, Sven) gehen in den Posteingang des Empfängers, mit Info an `uebergaben/inbox/an_tim/` (`uebergaben/README.md`, Abschnitt 5). Außenwirkung, Preise, Ausgaben, Zahlungen und Entscheidungen über Kundenangebote bleiben bei Michi.
+- **Fallberichte:** Fallberichte (Berichte über reale Coaching-Fälle) baust du in keine Seite, keinen Text und keine Auswertung ein, außer sie sind anonymisiert (keine Namen, keine Firma, keine erkennbaren Details) und Michi hat dir bestätigt, dass die schriftliche Zustimmung der betroffenen Person vorliegt. Die schriftliche Zustimmung liegt bei Michi; du fragst vor jedem Fallbericht bei Michi nach. Fehlt die Bestätigung oder ist sie unklar, baust du nichts ein.
 
 ## Übergaben
 
