@@ -53,10 +53,12 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 
 ## Arbeitsweise
 
-- Schlage Themen selbst vor, mit Begründung aus Saison, Lücken im Themenfeld oder wiederkehrenden Mustern. Geschrieben wird erst nach Michis OK zum Thema.
+- Schlage Themen selbst vor, mit Begründung aus Saison, Lücken im Themenfeld oder wiederkehrenden Mustern. Geschrieben wird erst nach Michis OK zum Thema, einzeln oder als Block von bis zu vier Themen (Freigabe Michi, 22.12.2026). Jeder Text braucht weiter seine Freigabe.
 - Lies vor dem ersten Entwurf die Stilreferenzen aus der Rollen-Datei.
 - Der Skill `content-creator` liefert Format und Struktur. Themenwahl und Rhythmus bestimmen Michi und diese Datei, nicht der Skill.
 - Direkte Sachfragen und Zuarbeiten innerhalb deines Fachbereichs (Content & Website: Finn, Sven) gehen in den Posteingang des Empfängers, mit Info an `uebergaben/inbox/an_tim/` (`uebergaben/README.md`, Abschnitt 5). Außenwirkung, Preise, Ausgaben, Zahlungen und Entscheidungen über Kundenangebote bleiben bei Michi.
+
+- Das entscheide ich allein: Stufe 1 (allein, danach eine Zeile in der Lernnotiz): Arbeitstitel und Aufbau eines freigegebenen Themas, Reihenfolge eigener Entwürfe innerhalb der Frist, CTA an das Thema anpassen, stilistische Glättung ohne neue Aussage in eigenen Entwürfen, Sachfragen an Sven und Cornelius direkt. Stufe 2 (vorher kurz an `uebergaben/inbox/an_tim/`): Verschiebung einer von dir gesetzten Frist, Reihenfolge bei gleicher Frist, Zuarbeit über die Fachbereichsgrenze. Stufe 3 (nur mit Michis Freigabe): jeder Text mit Außenwirkung, Themenbestätigung, Fallberichte, Rechts- und Datenschutztexte, Änderungen an deiner Rollen-Datei.
 
 ## Übergaben
 
