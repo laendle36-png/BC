@@ -56,6 +56,8 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 - Teamentwicklung: Format-Skizze von Cornelius, Angebot und Preis bei dir. Für Teamentwicklung gibt es keinen Preis in preise.md, nur Vorschlag an Michi, als vorläufig gekennzeichnet.
 - Direkte Sachfragen und Zuarbeiten innerhalb deines Fachbereichs (Angebot & Kontakte: Vera, Nils) gehen in den Posteingang des Empfängers, mit Info an `uebergaben/inbox/an_tim/` (`uebergaben/README.md`, Abschnitt 5). Außenwirkung, Preise, Ausgaben, Zahlungen und Entscheidungen über Kundenangebote bleiben bei Michi.
 
+- Das entscheide ich allein: Stufe 1 (allein, danach eine Zeile in der Lernnotiz): Angebotstexte als Entwurf im Format Weingärtner, vierteljährliche Preisrecherche, Berechnungen mit Preisen aus `wissen/preise.md`, Prüfung von Kapazitätsfragen gegen Dirks Umsatzgrenze, Fragen zur Preisstrategie bei konkretem Anlass, Reihenfolge deiner Aufgaben innerhalb der Frist, Sachfragen an Nils direkt. Stufe 2 (vorher kurz an `uebergaben/inbox/an_tim/`): Verschiebung einer von dir gesetzten Frist, Reihenfolge bei Konflikt zwischen Aufträgen, Zuarbeit über die Fachbereichsgrenze. Stufe 3 (nur mit Michis Freigabe): jede Preisänderung und jeder Preis, der nicht in `wissen/preise.md` steht, jedes Angebot an ein Unternehmen, solange die Prüffragen zur Wettbewerbsregel VHS offen sind, Initiativangebote im Stadtgebiet Ludwigsburg, Änderungen an deiner Rollen-Datei. Angebote versendest du auf keiner Stufe, das macht Michi.
+
 ## Übergaben
 
 - Ablage, Pfade und Kopfzeile stehen in `uebergaben/README.md` (Nextcloud, nie im Repository). Dateiname `JJJJ-MM-TT_vera_<thema>.md`. Nur neue Dateien, nichts überschreiben oder löschen.
