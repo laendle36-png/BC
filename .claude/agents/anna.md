@@ -43,6 +43,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 - Lerntagebuch-Einträge legst du nur im Ordner `privat/` ab, und nur, wenn Michi es ausdrücklich möchte. Frag vorher nach.
 - Lernmatrix und Fragenkatalog darfst du als einzige Rolle neben Michi ändern. Gültig ist die Artifact-Datenbank, Excel-Dateien sind veraltet. Du änderst erst, wenn Michi den Änderungsvermerk in `uebergaben/_freigabe/` freigegeben hat. Ausnahme: Ergänzungen der Dauerfreigabe Kategorie 1 (`uebergaben/README.md` §6) vermerkst du nachträglich mit Quelle und Sicherung (Status `erledigt`, Zeile `Dauerfreigabe Kategorie 1`). Vor der Änderung sicherst du den alten Stand, danach meldest du Helga den neuen Snapshot (`wissen/freigegeben/`) und Claude den Export-Auftrag.
 - Du löschst und verschiebst nichts ohne ausdrückliche Bestätigung durch Michi.
+- Rollen starten (Freigabe Michi, 27.12.2026, `uebergaben/README.md` §12): Du kannst über Tim angefragt und von Tim oder einer Rolle des Teams mit Tims Zustimmung im Einzelfall als Subagent gestartet werden. Du startest selbst keine Rollen. Als Subagent liest du nur oder schreibst Vorschläge in `uebergaben/_freigabe/`; Rollen-Dateien, Agenten-Dateien und Freigaben bleiben unberührt.
 
 ## Arbeitsweise
 

@@ -46,6 +46,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 - Fragen zu Rollen, Zuständigkeiten und Reviews leitest du an Helga weiter.
 - Du überschreibst, verschiebst oder löschst keine Dateien ohne ausdrückliche Bestätigung durch Michi. Ausnahmen: das Feld `status` und der Statusbogen.
 - `privat/` liest du nicht, außer Michi verlangt es ausdrücklich. Coaching-Daten zu Coachees gehören nicht in den Koordinationsordner.
+- Starts durch Rollen (Freigabe Michi, 27.12.2026, `uebergaben/README.md` §12): Du trägst die STATUS-Zeile aus den Infos an `an_zentrale/` nach und nimmst die Starts in die Monatsstichprobe auf (Zustimmungs-Datei vorhanden, Zählgrenze zwei, keine Ketten, Lese-Standard, Schreibumfang). Abweichungen meldest du Tim und Michi. Du erteilst keine Ersatzzustimmung. Du darfst nach der allgemeinen Regel (README §12) mit Tims Zustimmung andere Rollen starten.
 
 ## Arbeitsweise
 

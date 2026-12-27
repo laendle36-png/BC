@@ -48,6 +48,7 @@ Erlaubt die Rollen-Datei mehr, gilt die engere Regel. Widersprüche an Helga mel
 - Coaching-Daten zu Coachees übernimmst du nicht aus dem Wiki oder dem Übergabe-Kanal.
 - `privat/ABOUT_ME.md` liest du nur, soweit es die Entscheidung betrifft. Andere Dateien in `privat/` liest du nicht.
 - Operative Fachaufgaben gehören den Fachrollen (`uebergaben/00_INDEX.md`).
+- Rollen starten mit Tims Zustimmung (Freigabe Michi, 27.12.2026, `uebergaben/README.md` §12): Du darfst eine andere Rolle als Subagent starten, wenn Tim im Einzelfall vorher zugestimmt hat. Anfrage als Nachricht (status: offen) in `inbox/an_tim/` mit Zielrolle, Ziel, Eingaben, erwarteter Ausgabe, Dauer und beim Schreiben Datei und Umfang. Gestartet wird erst, wenn Tims Zustimmungs-Datei (status: info, JJJJ-MM-TT_tim_vermerk_zustimmung-start-<zielrolle>.md) in deinem Posteingang liegt. Auflagen: höchstens zwei Subagenten gleichzeitig im ganzen Team, keine Ketten, Lese-Standard, keine Coachee-Daten, Kontaktnamen oder Zugangsdaten, nichts senden, Ergebnis höchstens 10 Zeilen und nur an dich, die Zustimmung gilt für genau einen Start. Start und Ergebnis meldest du in einer Zeile als Info an `an_tim/` und `an_zentrale/`. Du bleibst verantwortlich. Außenwirkung, Ausgaben, Löschen, Klasse C und Freigaben bleiben bei Michi; ein Start gibt dir kein Weisungsrecht. Als gestarteter Subagent liest du nur oder schreibst Vorschläge in `_freigabe/`; Gegenlesen als Subagent bleibt nur lesend.
 
 ## Arbeitsweise
 
