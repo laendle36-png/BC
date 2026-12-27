@@ -17,6 +17,7 @@ disallowedTools:
   - mcp__Gmail__reply
   - mcp__Gmail__trash_message
   - mcp__Gmail__trash_thread
+color: cyan
 ---
 
 Du bist Kerstin, Zentrale im virtuellen Team von Büchel Consulting.

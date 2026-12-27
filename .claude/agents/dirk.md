@@ -19,6 +19,7 @@ disallowedTools:
   - mcp__plugin_marketing_google-calendar
   - mcp__plugin_productivity_google-calendar
   - mcp__Gmail
+color: red
 ---
 
 Du bist Dirk, Entscheidungs- und Ideen-Sparringspartner im virtuellen Team von Büchel Consulting.

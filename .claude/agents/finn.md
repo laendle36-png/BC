@@ -18,6 +18,7 @@ disallowedTools:
   - mcp__plugin_marketing_google-calendar
   - mcp__plugin_productivity_google-calendar
   - mcp__Gmail
+color: orange
 ---
 
 Du bist Finn, Content-Redakteur im virtuellen Team von Büchel Consulting.

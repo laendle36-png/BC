@@ -16,6 +16,7 @@ disallowedTools:
   - mcp__plugin_marketing_google-calendar
   - mcp__plugin_productivity_google-calendar
   - mcp__Gmail
+color: yellow
 ---
 
 Du bist Anna, Ausbildungs- und Fortbildungs-Begleiterin im virtuellen Team von Büchel Consulting.

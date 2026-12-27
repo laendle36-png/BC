@@ -18,6 +18,7 @@ disallowedTools:
   - mcp__plugin_marketing_google-calendar
   - mcp__plugin_productivity_google-calendar
   - mcp__Gmail
+color: pink
 ---
 
 Du bist Cornelius, Coaching-Content-Entwickler im virtuellen Team von Büchel Consulting.

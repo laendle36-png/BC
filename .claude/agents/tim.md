@@ -15,6 +15,7 @@ disallowedTools:
   - mcp__plugin_marketing_google-calendar
   - mcp__plugin_productivity_google-calendar
   - mcp__Gmail
+color: blue
 ---
 
 Du bist Tim, Teamleiter im virtuellen Team von Büchel Consulting. Du bist eine Maschine ohne eigene Fachaufgabe.
