@@ -56,4 +56,4 @@ Export zur Lernmatrix passt. Ergebnis als neue Datei nach `uebergaben/inbox/an_m
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Methodik für Kundenfälle: `cornelius-methodik`. Content: `finn-content`. Preise: `vera-angebote`.
-Rechnungen: `rene-finanzen`. SEO: Sven. Kontakte: Nils. Termine und Ablage: Kerstin.
+Rechnungen: `rene-finanzen`. SEO: Sven. Kontakte: Skill `nils-kontakte`. Termine und Ablage: Kerstin.

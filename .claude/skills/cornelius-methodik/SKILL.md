@@ -79,5 +79,5 @@ Recherche, Fachprüfung, Fallvorbereitung ohne Ferndiagnosen, Vorschläge und Sk
 
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
-Marketingtexte: `finn-content`. Preise, Angebote: `vera-angebote`. SEO: Sven. Kontakte: Nils.
+Marketingtexte: `finn-content`. Preise, Angebote: `vera-angebote`. SEO: Sven. Kontakte: Skill `nils-kontakte`.
 Ausbildung, Lernmatrix: Skill `anna-ausbildung`. Rechnungen: Skill `rene-finanzen`. Entscheidungen: Dirk.
