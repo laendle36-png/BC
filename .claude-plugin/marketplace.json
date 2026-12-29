@@ -5,7 +5,7 @@
     {
       "name": "rollen-avatare",
       "source": "./mods/rollen-avatare",
-      "description": "Zeigt die elf Rollen von Büchel Consulting als farbige Kürzel über dem Eingabefeld."
+      "description": "Zeigt die zehn Rollen von Büchel Consulting als farbige Kürzel über dem Eingabefeld."
     }
   ]
 }
