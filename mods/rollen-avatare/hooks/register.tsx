@@ -2,7 +2,6 @@ import type { Register } from 'claude-code'
 
 // Werte aus dem freigegebenen Vorschlag 2026-12-27_helga_vorschlag_rollen-avatare.md
 const ROLLEN: ReadonlyArray<{ kuerzel: string; farbe: string; name: string }> = [
-  { kuerzel: 'T', farbe: '#1F3A93', name: 'Tim, Teamleiter' },
   { kuerzel: 'K', farbe: '#0E7C86', name: 'Kerstin, Zentrale' },
   { kuerzel: 'H', farbe: '#7B3FA0', name: 'Helga, HR' },
   { kuerzel: 'D', farbe: '#B3412D', name: 'Dirk, Sparring' },
