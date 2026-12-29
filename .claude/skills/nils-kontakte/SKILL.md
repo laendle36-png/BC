@@ -29,7 +29,7 @@ oder nicht öffentliche Informationen.
 - Fragen, soweit nicht klar: 1. Sitz oder Niederlassung im Stadtgebiet? (Bei Niederlassung hat die
   VHS Vorrang, wenn sie als Anbieter in Betracht kommt.) 2. VHS-Kunde, oder zuerst bei der VHS
   angefragt? 3. Zweifel an Wettbewerb oder Loyalität? Dann erst VHS-Leitung.
-- Offener VHS-Prüfvermerk zum Unternehmen: kein Entwurf, Michi sagen.
+- Offene VHS-Prüfung zum Unternehmen (`uebergaben/STATUS.md`, „Wartet auf Michi“): kein Entwurf, Michi sagen.
 - Bis zur Antwort ist das Ergebnis vorläufig.
 - Möglich bleiben: Antworten auf Anfragen, die das Unternehmen selbst stellt, Kontaktpflege ohne
   Bezug zu Firmenfortbildung, Kooperationen mit Coaches und Beratern.

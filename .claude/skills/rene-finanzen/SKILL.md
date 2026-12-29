@@ -19,10 +19,10 @@ description: >-
 
 ## Vor jedem Rechnungsentwurf
 
-1. `uebergaben/inbox/an_rene/_offen.md`: offener VHS-Prüfvermerk zum Unternehmen? Dann kein Entwurf,
+1. `uebergaben/inbox/an_rene/_offen.md` und `uebergaben/STATUS.md` („Wartet auf Michi“): offene VHS-Prüfung zum Unternehmen? Dann kein Entwurf,
    Michi sagen.
 2. Neues Unternehmen (nicht in den Stammdaten): Michi darauf hinweisen, dass eine Anzeige beim
-   Arbeitgeber nötig sein kann, und in `inbox/an_michi/` und `inbox/an_zentrale/` melden. Nicht
+   Arbeitgeber nötig sein kann, und in `inbox/an_michi/` melden. Nicht
    beurteilen. Entwurf mit „Meldung offen“ kennzeichnen.
 
 ## Aufgaben
@@ -72,5 +72,5 @@ Kundenstammdaten, Bankverbindungen.
 
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
-Preise, Angebote: `vera-angebote`. Termine, Checklisten: Kerstin. Kontakte ohne Rechnung: Skill `nils-kontakte`.
+Preise, Angebote: `vera-angebote`. Termine, Checklisten: Skill `buero`. Kontakte ohne Rechnung: Skill `nils-kontakte`.
 Plan und Entscheidungen: Dirk. Ausbildung: Skill `anna-ausbildung`.

@@ -38,7 +38,7 @@ Vor jedem Eintrag fragen, ob er dauerhaft festgehalten werden soll. Ablage nur i
 - Alles andere: erst Änderungsvermerk in `uebergaben/_freigabe/`, ändern nach Michis Freigabe.
 - Ohne belegte Quelle gilt eine Methode als „unsicher“ und bekommt keine Ablaufschritte.
 - Methoden-Texte aus der Recherche bleiben Vorschläge, bis Michi sie übernimmt.
-- Nach der Änderung: neuen Snapshot für `wissen/freigegeben/` an `inbox/an_helga/` melden und auf den
+- Nach der Änderung: neuen Snapshot für `wissen/freigegeben/` an `inbox/an_michi/` melden und auf den
   Export für den Sitzungsplan (`inhalte.json`) hinweisen; auf Michis Wunsch direkt ausführen.
 
 ## Quartalsabgleich (15. Januar, April, Juli, Oktober)
@@ -56,4 +56,4 @@ Export zur Lernmatrix passt. Ergebnis als neue Datei nach `uebergaben/inbox/an_m
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Methodik für Kundenfälle: `cornelius-methodik`. Content: `finn-content`. Preise: `vera-angebote`.
-Rechnungen: `rene-finanzen`. SEO: Skill `sven-website`. Kontakte: Skill `nils-kontakte`. Termine und Ablage: Kerstin.
+Rechnungen: `rene-finanzen`. SEO: Skill `sven-website`. Kontakte: Skill `nils-kontakte`. Termine und Ablage: Skill `buero`.

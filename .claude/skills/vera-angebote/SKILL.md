@@ -30,9 +30,10 @@ Fragen an Michi, soweit nicht klar:
    wenn sie als Anbieter in Betracht kommt.)
 2. VHS-Kunde, oder zuerst bei der VHS angefragt?
 3. Zweifel an Wettbewerb oder Loyalität? Dann erst Abstimmung mit der VHS-Leitung.
+4. Neuer Auftraggeber, also beim Arbeitgeber schriftlich anzuzeigen?
 
-Außerdem `uebergaben/inbox/an_vera/_offen.md` auf einen offenen VHS-Prüfvermerk zum Unternehmen prüfen.
-Liegt einer vor: stoppen und Michi sagen. Bis alles beantwortet ist, ist das Ergebnis vorläufig.
+Außerdem `uebergaben/STATUS.md` („Wartet auf Michi“) auf eine offene VHS-Prüfung zum Unternehmen prüfen.
+Liegt eine vor: stoppen und Michi sagen. Bis alles beantwortet ist, ist das Ergebnis vorläufig.
 Hat das Unternehmen selbst angefragt, ist ein Angebot nach der Prüfung möglich, außer es hat zuerst
 bei der VHS angefragt.
 
