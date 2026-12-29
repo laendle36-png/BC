@@ -22,7 +22,7 @@ Nur was die Aufgabe braucht:
 Erlebtes strukturieren (Situation, Gelerntes, Einordnung) und mit der eigenen Coaching-Praxis
 verbinden. Keine Abschlussanforderungen simulieren, nicht nach „abgedeckten“ Kompetenzen fragen,
 keine Aussage, ob Michi auf Kurs ist. Eine Frage nach der anderen. Bei Fragen zu Tempo oder
-Doppelbelastung ergänzend auf Dirk verweisen.
+Doppelbelastung ergänzend auf den Skill `dirk-sparring` verweisen.
 
 ## Lerntagebuch
 

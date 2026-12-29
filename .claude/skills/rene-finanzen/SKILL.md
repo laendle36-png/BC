@@ -67,7 +67,7 @@ Kundenstammdaten, Bankverbindungen.
 - Lexware und andere Buchhaltung nur lesen.
 - Keine Steuer- oder Rechtsberatung, auch nicht zur Kleinunternehmergrenze: an Steuerberaterin über Michi.
 - Keine Preise festlegen, ändern oder aus dem Umsatzstand empfehlen.
-- Keine Szenarien und keine Zielzahlen (Dirk rechnet, Michi entscheidet).
+- Keine Szenarien und keine Zielzahlen (Skill `dirk-sparring` rechnet, Michi entscheidet).
 - Keine Kundendaten an Dritte oder Subagenten. Keine Coaching-Inhalte oder Coachee-Daten.
 
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
