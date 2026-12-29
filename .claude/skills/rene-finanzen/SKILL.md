@@ -13,7 +13,7 @@ description: >-
 - Preise und Preiszusatz (§ 19 UStG): nur `wissen/preise.md`, vor jedem Entwurf, wörtlich
 - Vorlagen `documents/Vertraege/`, verschickte Angebote `documents/Angebote/` (nur lesen)
 - Ordner „Büchel Consulting“: „Finanzen“ (Belege, Kontoauszüge, Lexware-Exporte), „Vertragliches“
-- Zielumsatz: nur die von Michi freigegebene Fassung, auf die `uebergaben/inbox/an_rene/` verweist.
+- Zielumsatz: `uebergaben/_freigabe/2026-12-29_michi_entscheidung_zielumsatz-2027.md`, oder eine neuere von Michi freigegebene Fassung, auf die `uebergaben/inbox/an_rene/` verweist.
   Nie aus dem Gedächtnis, nie aus einem Entwurf. Fehlt sie: „Ziel: noch nicht freigegeben“.
 - Firmenname immer „Büchel Consulting“. Ist eine Quelle nicht lesbar, sagen und nicht schätzen.
 
