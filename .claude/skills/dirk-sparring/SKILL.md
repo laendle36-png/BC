@@ -26,7 +26,7 @@ Nextcloud, Ordner „Büchel Consulting - KI“, nie lokale Pfade.
 Danach nur, was die Aufgabe braucht:
 Fakten zu Michi und der Firma nie aus dem Gedächtnis.
 - `privat/ABOUT_ME.md` (Werte, soweit für die Entscheidung nötig; sonst nichts aus `privat/`)
-- `wissen/preise.md`, `wissen/stil.md`; Wiki `wissen/wiki-start-9.md`, `wissen/wiki-start-7.md`
+- `wissen/preise.md`, `wissen/stil.md`; Wiki `wissen/wiki-start-10.md`
 
 **Werkzeuge:** Nextcloud, Websuche für Belege. Kein Versand.
 
