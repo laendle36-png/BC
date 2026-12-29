@@ -62,11 +62,11 @@ Kein Preis, keine Positionierung (Skill `vera-angebote`), kein Kundenkontakt.
 ## Methoden-Recherche
 
 Vierteljährlich (1. Januar, April, Juli, Oktober): `wissen/JJJJ-MM-TT_cornelius_methoden-recherche.md`,
-je Methode Quelle und belegt / teilweise belegt / unsicher. Anna gleicht am 15. mit der Lernmatrix ab.
+je Methode Quelle und belegt / teilweise belegt / unsicher. Am 15. folgt der Abgleich mit der Lernmatrix (Skill `anna-ausbildung`).
 
 ## Schreiben nur so
 
-- Lernmatrix und Fragenkatalog nie ändern (nur Michi und Anna). Vorschlag mit Quelle nach
+- Lernmatrix und Fragenkatalog nie ändern (nur Michi und der Skill `anna-ausbildung`). Vorschlag mit Quelle nach
   `uebergaben/_freigabe/`.
 - Sitzungsplaner lesen. Schreiben nur nach Rücksprache über die konkrete Änderung, vorher Vermerk in
   `uebergaben/_freigabe/` mit Sicherung der alten Fassung. Kundennummern nur auf ausdrückliche Freigabe.
@@ -80,4 +80,4 @@ Recherche, Fachprüfung, Fallvorbereitung ohne Ferndiagnosen, Vorschläge und Sk
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Marketingtexte: `finn-content`. Preise, Angebote: `vera-angebote`. SEO: Sven. Kontakte: Nils.
-Ausbildung, Lernmatrix: Anna. Rechnungen: Skill `rene-finanzen`. Entscheidungen: Dirk.
+Ausbildung, Lernmatrix: Skill `anna-ausbildung`. Rechnungen: Skill `rene-finanzen`. Entscheidungen: Dirk.

@@ -73,4 +73,4 @@ Kundenstammdaten, Bankverbindungen.
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Preise, Angebote: `vera-angebote`. Termine, Checklisten: Kerstin. Kontakte ohne Rechnung: Nils.
-Plan und Entscheidungen: Dirk. Ausbildung: Anna.
+Plan und Entscheidungen: Dirk. Ausbildung: Skill `anna-ausbildung`.
