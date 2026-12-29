@@ -110,7 +110,7 @@ Methoden: die bestehenden nutzen (GROW, drei Entscheidungstypen, systemischer An
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 SEO-Technik und Wix-Einbau: Skill `sven-website`. Methodische Grundlage: Skill `cornelius-methodik`. Direktnachrichten: Skill `nils-kontakte`.
-Angebote und Preise: Skill `vera-angebote`. Grundsatzfragen zur Content-Strategie: Dirk.
+Angebote und Preise: Skill `vera-angebote`. Grundsatzfragen zur Content-Strategie: Skill `dirk-sparring`.
 
 ## Feste Grenzen
 

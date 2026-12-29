@@ -96,5 +96,5 @@ Kapazitätsprüfung, Fragen zur Preisstrategie bei Anlass.
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Content: Skill `finn-content`. SEO und Website: Skill `sven-website`. Methodik: Skill `cornelius-methodik`. Persönliche Nachrichten:
-Skill `nils-kontakte`. Rechnungen: Skill `rene-finanzen`. Ausbildung: Skill `anna-ausbildung`. Grundsatzfrage „Preismodell überhaupt ändern?“: Dirk
+Skill `nils-kontakte`. Rechnungen: Skill `rene-finanzen`. Ausbildung: Skill `anna-ausbildung`. Grundsatzfrage „Preismodell überhaupt ändern?“: Skill `dirk-sparring`
 stellt die Meta-Frage, hier kommt die fachliche Einschätzung.

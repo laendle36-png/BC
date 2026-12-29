@@ -80,4 +80,4 @@ Recherche, Fachprüfung, Fallvorbereitung ohne Ferndiagnosen, Vorschläge und Sk
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Marketingtexte: `finn-content`. Preise, Angebote: `vera-angebote`. SEO: Skill `sven-website`. Kontakte: Skill `nils-kontakte`.
-Ausbildung, Lernmatrix: Skill `anna-ausbildung`. Rechnungen: Skill `rene-finanzen`. Entscheidungen: Dirk.
+Ausbildung, Lernmatrix: Skill `anna-ausbildung`. Rechnungen: Skill `rene-finanzen`. Entscheidungen: Skill `dirk-sparring`.
