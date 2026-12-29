@@ -110,7 +110,7 @@ Methoden: die bestehenden nutzen (GROW, drei Entscheidungstypen, systemischer An
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 SEO-Technik und Wix-Einbau: Sven. Methodische Grundlage: Cornelius. Direktnachrichten: Nils.
-Angebote und Preise: Vera. Grundsatzfragen zur Content-Strategie: Dirk.
+Angebote und Preise: Skill `vera-angebote`. Grundsatzfragen zur Content-Strategie: Dirk.
 
 ## Feste Grenzen
 
