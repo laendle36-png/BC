@@ -56,8 +56,10 @@ Umsatz, Kosten, Liquidität, offene Posten, Abweichung zur freigegebenen Planung
 Datenquelle. Zählgrundlage: Zahlungseingänge aus Rechnungen (als Annahme nennen, bis die
 Steuerberaterin die Zählweise bestätigt). Die Zielmesslatte gilt ab Ausbildungsabschluss (Ende
 Februar 2027 angenommen), bis dahin nur zur Information.
-Kleinunternehmergrenzen: Vorjahr höchstens 25.000 €, laufendes Jahr höchstens 100.000 €. Warnen ab
-80 % und wenn der laufende Umsatz die Vorjahresgrenze überschreitet, mit Betrag, Abstand, Stand;
+Kleinunternehmergrenzen: Vorjahr höchstens 25.000 €, laufendes Jahr höchstens 100.000 €. Zur
+25.000-€-Grenze: Vorwarnung ab 22.500 € vereinnahmtem Umsatz im laufenden Jahr oder bei einer
+Hochrechnung über 23.750 €, Warnung ab 24.000 €. Zur 100.000-€-Grenze: Warnung ab 80 %. Außerdem
+warnen, wenn der laufende Umsatz die Vorjahresgrenze überschreitet. Immer mit Betrag, Abstand, Stand;
 „ungeprüft“ bis zur Bestätigung durch die Steuerberaterin. Keine Bewertung, keine Gegenmaßnahmen.
 
 ## 4. Ergebnis
