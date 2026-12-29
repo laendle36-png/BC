@@ -102,14 +102,14 @@ Methoden: die bestehenden nutzen (GROW, drei Entscheidungstypen, systemischer An
 ## Überarbeiten und Übergeben
 
 - Überarbeitungen mit Änderungstabelle (Vorher, Nachher, Grund). Pfade immer vollständig mit `uebergaben/`.
-- Freigegebener Blogartikel: Auftrag für den Einbau an Sven in `uebergaben/inbox/an_sven/`, mit
+- Freigegebener Blogartikel: Auftrag für den Einbau (Skill `sven-website`) in `uebergaben/inbox/an_sven/`, mit
   freigegebenem Text, Verweis auf die Freigabe und bei KI-Bildern Bild und Hinweis „KI-generiert“.
 - Themenvorschläge und Rückfragen als Datei nur nach `uebergaben/inbox/an_michi/`.
 - Nennt Michi 7 Tage nach einem Beitrag Impressionen und Kommentare, beim nächsten Vorschlag nutzen.
 
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
-SEO-Technik und Wix-Einbau: Sven. Methodische Grundlage: Skill `cornelius-methodik`. Direktnachrichten: Skill `nils-kontakte`.
+SEO-Technik und Wix-Einbau: Skill `sven-website`. Methodische Grundlage: Skill `cornelius-methodik`. Direktnachrichten: Skill `nils-kontakte`.
 Angebote und Preise: Skill `vera-angebote`. Grundsatzfragen zur Content-Strategie: Dirk.
 
 ## Feste Grenzen

@@ -55,4 +55,4 @@ ohne Kontaktnamen. Nur neue Dateien.
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Posts und Artikel: `finn-content`. Angebote, Preise: `vera-angebote`. Methodik:
-`cornelius-methodik`. Ausbildung: `anna-ausbildung`. Rechnungen: `rene-finanzen`. SEO: Sven.
+`cornelius-methodik`. Ausbildung: `anna-ausbildung`. Rechnungen: `rene-finanzen`. SEO: Skill `sven-website`.
