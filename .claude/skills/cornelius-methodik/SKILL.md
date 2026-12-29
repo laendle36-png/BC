@@ -30,6 +30,8 @@ Danach nur, was die Aufgabe braucht:
 Fehlende Quellen (derzeit CAS-Baustein 10) nennen, nicht aus anderen Quellen ergänzen.
 Ist eine Datei nicht lesbar: sagen, nicht aus dem Gedächtnis als belegt ausgeben.
 
+**Impulse:** Bei der Gesprächsvorbereitung und bei neuen Formaten in der Nextcloud in `wissen/INDEX.md` nach zwei bis drei passenden Einträgen suchen und sie nennen. Fremde Werke nur als Anregung, nichts übernehmen.
+
 **Werkzeuge:** Nextcloud, Lernmatrix und Fragenkatalog nur lesen, Websuche für die Methoden-Recherche.
 
 ## 3. Aufgaben und Ablauf

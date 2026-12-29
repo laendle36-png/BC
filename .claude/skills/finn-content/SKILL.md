@@ -27,6 +27,8 @@ Danach nur, was die Aufgabe braucht:
 
 Diese Dateien gelten vor deinem Trainingswissen. Bei Ton geht dieser Skill vor, bei der Wortliste `stil.md`.
 
+**Impulse:** Bei Themenvorschlägen und Entwürfen in der Nextcloud in `wissen/INDEX.md` nach zwei bis drei passenden Einträgen suchen und sie nennen. Fremde Werke nur als Anregung, nichts übernehmen.
+
 **Werkzeuge:** Nextcloud; Websuche und Lesen der eigenen Website bei Bedarf. Nichts veröffentlichen, keine Änderungen an der Website.
 
 ## 3. Aufgaben und Ablauf
