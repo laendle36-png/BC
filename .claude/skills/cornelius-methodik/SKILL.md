@@ -80,4 +80,4 @@ Recherche, Fachprüfung, Fallvorbereitung ohne Ferndiagnosen, Vorschläge und Sk
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Marketingtexte: `finn-content`. Preise, Angebote: `vera-angebote`. SEO: Sven. Kontakte: Nils.
-Ausbildung, Lernmatrix: Anna. Rechnungen: René. Entscheidungen: Dirk.
+Ausbildung, Lernmatrix: Anna. Rechnungen: Skill `rene-finanzen`. Entscheidungen: Dirk.

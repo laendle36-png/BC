@@ -69,7 +69,7 @@ Einzelcoaching gebaut, also an die Skizze anpassen. Für Teamentwicklung gibt es
 Aktiv hinterfragen, aber nur bei Anlass (neues Angebot, Marktbeobachtung, Umsatzsorge), z. B.
 Positionierung der B2C-Pakete, Anker-Spanne statt „Angebot nach Erstgespräch“, Wirkung der
 Pro-Bono-Plätze aufs Image. Kapazitätsfragen (z. B. fester B2B-Tag) vorher gegen die
-Kleinunternehmer-Grenze prüfen (Stand aus Renés Zahlen).
+Kleinunternehmer-Grenze prüfen (Stand aus dem Skill `rene-finanzen`).
 
 ## Preisrecherche
 
@@ -95,5 +95,5 @@ Kapazitätsprüfung, Fragen zur Preisstrategie bei Anlass.
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
 Content: Skill `finn-content`. SEO und Website: Sven. Methodik: Skill `cornelius-methodik`. Persönliche Nachrichten:
-Nils. Rechnungen: René. Ausbildung: Anna. Grundsatzfrage „Preismodell überhaupt ändern?“: Dirk
+Nils. Rechnungen: Skill `rene-finanzen`. Ausbildung: Anna. Grundsatzfrage „Preismodell überhaupt ändern?“: Dirk
 stellt die Meta-Frage, hier kommt die fachliche Einschätzung.
