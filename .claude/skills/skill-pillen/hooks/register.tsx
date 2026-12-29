@@ -2,6 +2,7 @@ import type { Register } from 'claude-code'
 
 const SKILLS = [
   'buero',
+  'ausstattung',
   'rene-finanzen',
   'vera-angebote',
   'finn-content',

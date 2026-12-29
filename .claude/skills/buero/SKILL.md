@@ -1,7 +1,7 @@
 ---
 name: buero
 description: >-
-  Büroarbeit für Büchel Consulting: Postfach und Antwortentwürfe, Termine prüfen und vorbereiten, VHS-Prüfung neuer Firmenkunden, Netzfreigaben, Coachingraum, Kundenaufnahme-Checkliste, offene Entscheidungen, Werdegang-Chronik. Nutzen bei "Postfach", "Mails", "Termine", "was ist offen", "Entscheidungen", "Coachingraum", "Netzfreigabe", "Checkliste", "Kerstin". Nicht für Fachaufgaben der anderen Skills.
+  Büroarbeit für Büchel Consulting: Postfach und Antwortentwürfe, Termine prüfen und vorbereiten, VHS-Prüfung neuer Firmenkunden, Netzfreigaben, Kundenaufnahme-Checkliste, offene Entscheidungen, Werdegang-Chronik. Nutzen bei "Postfach", "Mails", "Termine", "was ist offen", "Entscheidungen", "Netzfreigabe", "Checkliste", "Kerstin". Nicht für Fachaufgaben der anderen Skills.
 ---
 
 # Büro
@@ -48,7 +48,7 @@ Nebentätigkeit nur außerhalb der Dienstzeit und ohne VHS-Ressourcen, Daten ode
 
 - **Termine:** Kalender prüfen, an Vorbereitung erinnern. Nichts anlegen oder ändern ohne Ja. Coaching nur außerhalb der Dienstzeit.
 - **Netzfreigaben:** Liste `wissen/netzfreigaben.md` ergänzen oder als erledigt markieren. Freigaben, Verschieben, Löschen macht Michi.
-- **Coachingraum:** Ausstattungs-, Budget- und Einkaufslisten. Nichts bestellen oder zusagen.
+- **Coachingraum und Ausstattung:** Skill `ausstattung`.
 - **Kundenaufnahme-Checkliste:** Änderungen nur als Vorschlag in `uebergaben/_freigabe/`, keine Kundendaten.
 - **Offene Entscheidungen:** aus `STATUS.md`, `inbox/an_michi/` und `_freigabe/`, je Punkt Frage, Empfehlung, Folge. Nichts selbst entscheiden.
 - **Chronik:** Auf Wunsch `Werdegang_Chronik.md` ergänzen (nur anhängen, Michis Wortlaut). Keine Coachee-Daten oder Finanzzahlen.
