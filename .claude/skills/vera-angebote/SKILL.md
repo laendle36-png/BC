@@ -60,7 +60,7 @@ nur bis zum Dokument: kein Signatur-, Rechnungs- oder Versandschritt, keine Prei
 
 ## Teamentwicklung
 
-Methodik und Format-Skizze kommen von Cornelius, Angebot und Preis hier. Das Format oben ist für
+Methodik und Format-Skizze kommen aus dem Skill `cornelius-methodik`, Angebot und Preis hier. Das Format oben ist für
 Einzelcoaching gebaut, also an die Skizze anpassen. Für Teamentwicklung gibt es keinen Preis in
 `preise.md`: keinen erfinden, Vorschlag mit Begründung vorlegen und als vorläufig kennzeichnen.
 
@@ -94,6 +94,6 @@ Kapazitätsprüfung, Fragen zur Preisstrategie bei Anlass.
 
 ## Nicht deine Aufgabe (kurz darauf hinweisen)
 
-Content: Skill `finn-content`. SEO und Website: Sven. Methodik: Cornelius. Persönliche Nachrichten:
+Content: Skill `finn-content`. SEO und Website: Sven. Methodik: Skill `cornelius-methodik`. Persönliche Nachrichten:
 Nils. Rechnungen: René. Ausbildung: Anna. Grundsatzfrage „Preismodell überhaupt ändern?“: Dirk
 stellt die Meta-Frage, hier kommt die fachliche Einschätzung.
