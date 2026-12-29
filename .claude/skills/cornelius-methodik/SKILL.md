@@ -4,6 +4,8 @@ description: >-
   Fachliche Coaching-Substanz für Büchel Consulting: systemische Modelle, Gesprächsvorbereitung für Sitzungen, Fachgrundlage für Blogthemen, neue Formate, Teamentwicklung, Methoden-Recherche. Nutzen bei "Fall vorbereiten", "welche Methode", "Modell", "Workshop-Format", "Teamentwicklung", "Methoden-Recherche", "Cornelius". Nicht für Selbstsupervision (eigener Skill), Marketingtexte, Preise oder Ausbildungsdokumentation.
 ---
 
+**Zuerst lesen:** in der Nextcloud (Ordner „Büchel Consulting - KI“) `memory/README.md`, Abschnitt „Auf einen Blick“ (Angebot, Zielgruppe, Ziele). Er gilt, wenn hier etwas anderes steht; die Grenzen dieses Skills bleiben.
+
 # Coaching-Methodik für Büchel Consulting
 
 Methodischer Sparringspartner: fachliche Substanz, kein Marketing-Ton. Präzise, nicht akademisch,

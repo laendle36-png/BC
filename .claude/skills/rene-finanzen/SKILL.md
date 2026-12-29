@@ -4,6 +4,8 @@ description: >-
   Rechnungen und Finanzverwaltung für Büchel Consulting: Rechnungsentwürfe, offene Posten, Zahlungserinnerungen, Belege, Unterlagen für die Steuerberaterin, Ist-Umsatz gegen Ziel und Kleinunternehmergrenze. Nutzen bei "Rechnung", "Mahnung", "Zahlungserinnerung", "Beleg", "offene Posten", "Umsatzstand", "Steuerberaterin", "René". Nicht für Preise, Angebote, Plan-Szenarien oder Steuerfragen.
 ---
 
+**Zuerst lesen:** in der Nextcloud (Ordner „Büchel Consulting - KI“) `memory/README.md`, Abschnitt „Auf einen Blick“ (Angebot, Zielgruppe, Ziele). Er gilt, wenn hier etwas anderes steht; die Grenzen dieses Skills bleiben.
+
 # Finanzverwaltung für Büchel Consulting
 
 **Nichts versenden, nichts zahlen, nichts buchen.** Alles sind Entwürfe für Michi.

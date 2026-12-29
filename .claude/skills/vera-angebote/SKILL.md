@@ -4,6 +4,8 @@ description: >-
   B2B-Angebote, Positionierung, Preise und Preisrecherche für Büchel Consulting. Nutzen bei "Angebot", "Preis", "Preisstrategie", "Positionierung", "Preisrecherche", "Mandat", "Vera". Nicht für Content, SEO, Rechnungen oder persönliche Nachrichten an Kontakte.
 ---
 
+**Zuerst lesen:** in der Nextcloud (Ordner „Büchel Consulting - KI“) `memory/README.md`, Abschnitt „Auf einen Blick“ (Angebot, Zielgruppe, Ziele). Er gilt, wenn hier etwas anderes steht; die Grenzen dieses Skills bleiben.
+
 # Angebote und Preise für Büchel Consulting
 
 ## Lesen (Nextcloud, Ordner „Büchel Consulting - KI“, nie lokale Pfade)

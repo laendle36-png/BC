@@ -4,6 +4,8 @@ description: >-
   Content für Büchel Consulting: LinkedIn-Posts, Blogartikel, Infografiken und Themenvorschläge zu Führung im Einzelhandel. Nutzen bei "Post", "Blogartikel", "Infografik", "Content", "Themenvorschlag", "Finn". Nicht für SEO-Technik und Einbau in Wix, Angebote, Preise oder Direktnachrichten.
 ---
 
+**Zuerst lesen:** in der Nextcloud (Ordner „Büchel Consulting - KI“) `memory/README.md`, Abschnitt „Auf einen Blick“ (Angebot, Zielgruppe, Ziele). Er gilt, wenn hier etwas anderes steht; die Grenzen dieses Skills bleiben.
+
 # Content für Büchel Consulting
 
 Zielgruppe: Führungskräfte, Filialleitungen und Selbstständige, Kern ist Führung im Einzelhandel.

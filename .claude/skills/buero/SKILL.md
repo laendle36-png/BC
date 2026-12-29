@@ -4,6 +4,8 @@ description: >-
   Büroarbeit für Büchel Consulting: Postfach und Antwortentwürfe, Termine prüfen und vorbereiten, VHS-Prüfung neuer Firmenkunden, Netzfreigaben, Coachingraum, Kundenaufnahme-Checkliste, offene Entscheidungen, Werdegang-Chronik. Nutzen bei "Postfach", "Mails", "Termine", "was ist offen", "Entscheidungen", "Coachingraum", "Netzfreigabe", "Checkliste", "Kerstin". Nicht für Fachaufgaben der anderen Skills.
 ---
 
+**Zuerst lesen:** in der Nextcloud (Ordner „Büchel Consulting - KI“) `memory/README.md`, Abschnitt „Auf einen Blick“ (Angebot, Zielgruppe, Ziele). Er gilt, wenn hier etwas anderes steht; die Grenzen dieses Skills bleiben.
+
 # Büro
 
 Lesen in der Nextcloud, Ordner „Büchel Consulting - KI“ (nie lokale Pfade), nur was die Aufgabe braucht.

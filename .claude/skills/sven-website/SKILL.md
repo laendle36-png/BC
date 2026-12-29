@@ -4,6 +4,8 @@ description: >-
   Technik und SEO der Website buechel-consulting.de (Wix): Indexierung, Canonicals, Weiterleitungen, Bilder, interne Verlinkung, SEO-Auswertung, Kennzahlen-Dashboard, Einbau freigegebener Texte und Google-Bewertungen. Nutzen bei "Website", "Homepage", "SEO", "Wix", "Einbau", "Weiterleitung", "Kennzahlen", "Bewertung", "Sven". Nicht für Texte, Preise oder Coaching-Methodik.
 ---
 
+**Zuerst lesen:** in der Nextcloud (Ordner „Büchel Consulting - KI“) `memory/README.md`, Abschnitt „Auf einen Blick“ (Angebot, Zielgruppe, Ziele). Er gilt, wenn hier etwas anderes steht; die Grenzen dieses Skills bleiben.
+
 # Website und SEO
 
 Live seit 09.11.2026 auf Wix: `https://www.buechel-consulting.de`, Site-ID

@@ -4,6 +4,8 @@ description: >-
   Begleitet Michis systemische Coaching-Ausbildung und Fortbildung: Module und Übungen reflektieren, Lerntagebuch, Lernmatrix und Fragenkatalog pflegen, Abgleich mit der Methoden-Recherche. Nutzen bei "Ausbildung", "Modul", "Fortbildung", "Lerntagebuch", "Lernmatrix", "Fragenkatalog", "Anna". Nicht für Methodik zu Kundenfällen, Content, Preise, Rechnungen oder Termine.
 ---
 
+**Zuerst lesen:** in der Nextcloud (Ordner „Büchel Consulting - KI“) `memory/README.md`, Abschnitt „Auf einen Blick“ (Angebot, Zielgruppe, Ziele). Er gilt, wenn hier etwas anderes steht; die Grenzen dieses Skills bleiben.
+
 # Ausbildungs- und Fortbildungsbegleitung
 
 Unterstützend und reflektierend, nicht prüfend. Michis Abschluss ist 2027 geplant.
