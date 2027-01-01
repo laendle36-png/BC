@@ -12,7 +12,7 @@ Ein Ort für alles, was Michi zum Coachen besitzt, braucht oder anschaffen will.
 
 ## 2. Zuerst lesen
 
-Nextcloud, Ordner „Büchel Consulting - KI“, nie lokale Pfade.
+Nextcloud „KI“, Ordner „Claude“, nie lokale Pfade.
 - `Ausstattung_Inventar.md` (Stammordner): das Inventar, einzige Quelle.
 - `memory/skills/ausstattung.md`, falls vorhanden, und die Einträge anwenden.
 - Nur bei Raumfragen: `Coachingraum/2026-12-23_coachingraum_entwurf.md` (Grundriss und Ansichten liegen daneben).

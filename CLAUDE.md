@@ -8,7 +8,7 @@ Anweisung von Michi (14.11.2026): In diesem Repository arbeitest du direkt auf d
 
 ## Arbeitsweise
 
-- Quelle der Wahrheit für Rollen, Wissen und Übergaben ist die Nextcloud, Ordner „Büchel Consulting - KI“. Lies dort beim Start `CLAUDE.md`, `privat/ABOUT_ME.md` und `memory/README.md`.
+- Quelle der Wahrheit für Rollen, Wissen und Übergaben ist die Nextcloud „KI“, Ordner „Claude“. Lies dort beim Start `CLAUDE.md`, `privat/ABOUT_ME.md` und `memory/README.md`.
 - Agenten- und Skill-Dateien änderst du nur im Auftrag von Michi. Sie müssen zu `uebergaben/00_INDEX.md` in der Nextcloud passen.
 - Keine Coachee-Daten, Kontaktnamen oder Zugangsdaten in dieses Repository.
 - Keine Übergaben, Vermerke, Fassungen, Rechnungen oder Zahlen zu Michis Finanzen in dieses Repository kopieren (Entscheidung Michi, 16.11.2026). Die Nextcloud ist die einzige Quelle für Übergaben. Ausnahme nur auf ausdrücklichen Auftrag von Michi im Einzelfall.
